@@ -17,3 +17,5 @@
 |14| Pay with Debit   |  High | None |
 |15| Be able to get Delivery | Med | None|
 |16| Order Items from post | Med | None |
+|17| Log In |Med| None|
+|18| Log Out| Med| None |
