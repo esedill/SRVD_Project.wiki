@@ -19,4 +19,4 @@
 |16| Order Items from post | Med | None |
 |17| Log In |Med| None|
 |18| Log Out| Med| None |
-|19| Resister| Med | None| 
+|19| Register| Med | None| 
