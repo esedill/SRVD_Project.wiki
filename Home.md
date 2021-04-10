@@ -4,4 +4,4 @@
 [Improved Use-Case Diagram](https://github.com/esedill/SRVD_Project/wiki/Improved-Use-Case-Diagram)<br>
 [Registration Sequence Diagram](https://github.com/esedill/SRVD_Project/wiki/Registration-Sequence-Diagram)<br>
 [Login Sequence Diagram](https://github.com/esedill/SRVD_Project/wiki/Login-Sequence-Diagram)<br>
-[Post Pic Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/Post-Pic-Diagram.png)<br>
+[Post Pic Diagram](https://github.com/esedill/SRVD_Project/wiki/Post-Pic-Diagram)<br>
