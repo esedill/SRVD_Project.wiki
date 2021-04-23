@@ -14,8 +14,8 @@
 [Rate Experience Diagram]()<br>
 [Receive Item Diagram]()<br>
 [Register Diagram](https://github.com/esedill/SRVD_Project/blob/main/pics/Register.png)<br>
-[Reservations Diagram]()<br>
-[Specials Diagram]()<br>
-[Wait Time Diagram]()<br>
+[Reservations Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/reservations.png)<br>
+[Specials Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/specials.png)<br>
+[Wait Time Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/wait%20time.png)<br>
  
 
