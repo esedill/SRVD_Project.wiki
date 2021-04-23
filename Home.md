@@ -5,3 +5,17 @@
 [Registration Sequence Diagram](https://github.com/esedill/SRVD_Project/wiki/Registration-Sequence-Diagram)<br>
 [Login Sequence Diagram](https://github.com/esedill/SRVD_Project/wiki/Login-Sequence-Diagram)<br>
 [Post Pic Diagram](https://github.com/esedill/SRVD_Project/wiki/Post-Pic-Diagram)<br>
+[Contact Diagram]()<br>
+[log-out Diagram]()<br>
+[Location Diagram]()<br>
+[Order from Post Diagram]()<br>
+[Pay Diagram]()<br>
+[Post Cost Diagram]()<br>
+[Rate Experience Diagram]()<br>
+[Receive Item Diagram]()<br>
+[Register Diagram]()<br>
+[Reservations Diagram]()<br>
+[Specials Diagram]()<br>
+[Wait Time Diagram]()<br>
+ 
+
