@@ -13,7 +13,7 @@
 [Post Cost Diagram]()<br>
 [Rate Experience Diagram]()<br>
 [Receive Item Diagram]()<br>
-[Register Diagram]()<br>
+[Register Diagram](https://github.com/esedill/SRVD_Project/blob/main/pics/Register.png)<br>
 [Reservations Diagram]()<br>
 [Specials Diagram]()<br>
 [Wait Time Diagram]()<br>
