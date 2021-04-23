@@ -10,9 +10,9 @@
 [Location Diagram]()<br>
 [Order from Post Diagram]()<br>
 [Pay Diagram]()<br>
-[Post Cost Diagram]()<br>
-[Rate Experience Diagram]()<br>
-[Receive Item Diagram]()<br>
+[Post Cost Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/post%20cost.png)<br>
+[Rate Experience Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/Rate%20experence.png)<br>
+[Receive Item Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/Recive%20Item.pnghttps://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/Recive%20Item.png)<br>
 [Register Diagram](https://github.com/esedill/SRVD_Project/blob/main/pics/Register.png)<br>
 [Reservations Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/reservations.png)<br>
 [Specials Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/specials.png)<br>
