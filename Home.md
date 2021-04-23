@@ -5,7 +5,7 @@
 [Registration Sequence Diagram](https://github.com/esedill/SRVD_Project/wiki/Registration-Sequence-Diagram)<br>
 [Login Sequence Diagram](https://github.com/esedill/SRVD_Project/wiki/Login-Sequence-Diagram)<br>
 [Post Pic Diagram](https://github.com/esedill/SRVD_Project/wiki/Post-Pic-Diagram)<br>
-[Contact Diagram]()<br>
+[Contact Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/contact.png)<br>
 [log-out Diagram]()<br>
 [Location Diagram]()<br>
 [Order from Post Diagram]()<br>
