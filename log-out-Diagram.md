@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/log%20out.png)
