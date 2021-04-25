@@ -5,17 +5,17 @@
 [Registration Sequence Diagram](https://github.com/esedill/SRVD_Project/wiki/Registration-Sequence-Diagram)<br>
 [Login Sequence Diagram](https://github.com/esedill/SRVD_Project/wiki/Login-Sequence-Diagram)<br>
 [Post Pic Diagram](https://github.com/esedill/SRVD_Project/wiki/Post-Pic-Diagram)<br>
-[Contact Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/contact.png)<br>
-[log-out Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/log%20out.png)<br>
-[Location Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/location.png)<br>
-[Order from Post Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/order%20from%20post.png)<br>
+[Contact Diagram](https://github.com/esedill/SRVD_Project/wiki/Contact-Diagram)<br>
+[log-out Diagram](https://github.com/esedill/SRVD_Project/wiki/log-out-Diagram)<br>
+[Location Diagram](https://github.com/esedill/SRVD_Project/wiki/Location-Diagram)<br>
+[Order from Post Diagram](https://github.com/esedill/SRVD_Project/wiki/Order-from-Post-Diagram)<br>
 [Pay Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/pay.png)<br>
-[Post Cost Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/post%20cost.png)<br>
-[Rate Experience Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/Rate%20experence.png)<br>
-[Receive Item Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/Recive%20Item.png)<br>
-[Register Diagram](https://github.com/esedill/SRVD_Project/blob/main/pics/Register.png)<br>
-[Reservations Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/reservations.png)<br>
-[Specials Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/specials.png)<br>
-[Wait Time Diagram](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/wait%20time.png)<br>
+[Post Cost Diagram](https://github.com/esedill/SRVD_Project/wiki/Post-Cost-Diagram)<br>
+[Rate Experience Diagram](https://github.com/esedill/SRVD_Project/wiki/Rate-Experience-Diagram)<br>
+[Receive Item Diagram](https://github.com/esedill/SRVD_Project/wiki/Receive-Item-Diagram)<br>
+[Register Diagram](https://github.com/esedill/SRVD_Project/wiki/Register-Diagram)<br>
+[Reservations Diagram](https://github.com/esedill/SRVD_Project/wiki/Reservations-Diagram)<br>
+[Specials Diagram](https://github.com/esedill/SRVD_Project/wiki/Specials-Diagram)<br>
+[Wait Time Diagram](https://github.com/esedill/SRVD_Project/wiki/Wait-Time-Diagram)<br>
  
 
