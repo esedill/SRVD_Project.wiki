@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/esedill/SRVD_Project/main/pics/wait%20time.png)
