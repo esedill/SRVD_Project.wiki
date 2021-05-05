@@ -13,10 +13,11 @@
 |10| Users can give app company feedback or resolve issues or malicious reviews| Low | None|
 |11| User can post how long the wait was for food | Low | None|
 |12| Users can put reservations for participating restaurants | Med | None |
-|13| Pay with Credit  |  High | None |
-|14| Pay with Debit   |  High | None |
+|13| Pay with Credit, Debit, Register  |  High | None |
+|14| Reservations|  High | None |
 |15| Be able to get Delivery | Med | None|
 |16| Order Items from post | Med | None |
 |17| Log In |Med| None|
 |18| Log Out| Med| None |
 |19| Register| Med | None| 
+|20| Post Location| Med | None|
