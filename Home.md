@@ -15,6 +15,6 @@
 [Reservations Diagram](https://github.com/esedill/SRVD_Project/wiki/Reservations-Diagram)<br>
 [Specials Diagram](https://github.com/esedill/SRVD_Project/wiki/Specials-Diagram)<br>
 [Wait Time Diagram](https://github.com/esedill/SRVD_Project/wiki/Wait-Time-Diagram)<br>
- 
+[Follow Other Users](https://github.com/esedill/SRVD_Project/wiki/Follow-Other-Users)
 
 
